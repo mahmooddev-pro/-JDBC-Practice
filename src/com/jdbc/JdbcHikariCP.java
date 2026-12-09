@@ -12,7 +12,7 @@ public class JdbcHikariCP {
 		try {
 //			String url = "jdbc:mysql://localhost:3306/Empoyeeinfodb";
 //			String username = "root";
-//			String password = "05_Dec_2001";
+//			String password = "password";
 //			
 //			HikariConfig  cp= new HikariConfig();
 //			cp.setJdbcUrl(url);
