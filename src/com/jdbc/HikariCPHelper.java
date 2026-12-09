@@ -15,7 +15,7 @@ public class HikariCPHelper {
 
             String url = "jdbc:mysql://localhost:3306/Empoyeeinfodb";
             String username = "root";
-            String password = "05_Dec_2001";
+            String password = "password";
 
             HikariConfig hc = new HikariConfig();
 //Configretion //
