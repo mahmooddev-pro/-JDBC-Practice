@@ -13,7 +13,7 @@ public class JdbcwithDatasourc {
 		try {
 			String url = "jdbc:mysql://localhost:3306/Empoyeeinfodb";
 			String username = "root";
-			String password = "05_Dec_2001";
+			String password = "password";
 			MysqlDataSource ds = new MysqlDataSource();
 			ds.setUrl(url);
 			ds.setUser(username);
