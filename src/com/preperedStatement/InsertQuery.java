@@ -15,7 +15,7 @@ public class InsertQuery {
 			
 			String url = "jdbc:mysql://localhost:3306/Empoyeeinfodb";
 			String username ="root";
-			String password = "05_Dec_2001";
+			String password = "password";
 			
 		Connection con = 	DriverManager.getConnection(url,username,password);
 			String query = "insert into employee (sid,sname,saddress)values (?,?,?)";
