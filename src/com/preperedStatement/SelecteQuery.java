@@ -15,7 +15,7 @@ public class SelecteQuery {
 			
 			String url = "jdbc:mysql://localhost:3306/Empoyeeinfodb";
 			String username = "root";
-			String password = "05_Dec_2001";
+			String password = "password";
 			Connection con = DriverManager.getConnection(url,username,password);
 			String query = "SELECT * FROM employee";
 			PreparedStatement pr = con.prepareStatement(query);
